@@ -19,14 +19,10 @@ http {
     image/svg+xml                         svg svgz;
     image/x-icon                          ico;
   }
-  default_type application/octet-stream;  
+  default_type text/html;
 # Redirect all logs to Heroku's log stream
   error_log stderr;
   access_log /dev/stdout;
-  
-  # --- FIX: Force the default type to text/html ---
-  default_type  text/html;
-  # -----------------------------------------------
 
   sendfile      on;
   keepalive_timeout 65;
